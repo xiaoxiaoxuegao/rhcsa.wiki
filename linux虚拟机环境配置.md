@@ -26,3 +26,15 @@
 1.CD/DVD
 
 2.选择安装的镜像
+
+4.安装完之后先用root登陆 进行一些配置
+
+ 打开terminal
+
+ mount /dev/sr0 /mnt
+
+ yum-config-manager --add-repo=file:///mnt
+
+ echo "gpgcheck=0">> /etc/yum.repos.d/mnt.repo
+
+5.关机然后做一个快照 防止毁坏

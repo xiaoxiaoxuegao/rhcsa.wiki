@@ -181,6 +181,76 @@ ls db[a-Z] 打印文件 db开头的任意字符文件
 
 17.转义字符：\特殊字符＝》取消了特殊符号的意义
 
+18.删除文件命令：rm(remove) 文件名（无提示）
+
+19.删除文件时提示：rm –i 文件名 
+
+例：rm: remove regular empty file ‘12’? 
+
+20．删除目录：rm  -r 目录名
+
+21．强制删除：rm –rf  文件名 （慎用）
+
+22． i和f冲突时 f生效冲突时时 ：rm  -rif  music/ 
+
+23．删除所有文件(系统不能用了) rm –rf /*
+
+24.创建目录 mkdir(make direction) 目录名(不可以创建路径目录)
+
+例：mkdir 123/234/345 不允许
+
+25.递归创建目录:mkdir 文件目录 -p（创建多个从属目录）
+
+例：mkdir 123/234/345 –p 创建出文件123 123下面有 234 234下面有345
+26.删除目录的命令：rmdir(remove direction) 目录名(目录下面有目录不能删除)
+
+例： rmdir 123 不允许 因为下面有234／345
+
+27.删除里面有文件的目录：rmdir 文件目录 –p(目录下面有目录都一起删除) 不常用
+
+例如：rmdir 123/234/345/ -p
+
+28.复制文件命令：cp 拷贝的原文件 目标目录
+
+例如：cp  /etc/hosts  .／ 把/etc/hosts拷贝到当前目录
+
+29.复制文件命令并更名：cp 拷贝的原文件 目标目录/新名字
+
+例如：cp  /etc/hosts  ／home/snow/hosts.notmod
+
+30.复制文件命令并更名并保留文件原有属性：cp –a 拷贝的原文件 目标目录(需要权限)
+
+例：cp  -a  /etc/hosts  ／home/snow/hosts.notmod
+
+31.-a==>-dR
+
+32.移动文件命令：mv(move) 目标文件 目标目录
+
+例：mv /home/snow/file1  /tmp/ 把/home/snow/file1移动到/tmp/
+
+33.linux下没有重命名的命令但是:mv 原文件名 要改得名
+
+例 ：mv  123  456文件123变成456
+
+34.查看文件命令:cat/tac/more/less/head/tail等等
+
+35. cat 文件名
+
+36. tac 文件名
+
+cat能用的参数 tac用不了 显示出的文件细节内容是倒过来的
+
+37．More 分页显示 限制非常大 只能往下翻 不能网上翻
+
+38. less灵活(可以上下翻)
+
+39.head／tail（显示文件头/后10行） 
+
+例：head／tail -3 passwd  显示passwd的头／后三行
+
+
+
+
 
 
 

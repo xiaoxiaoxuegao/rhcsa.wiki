@@ -36,3 +36,12 @@ grep “root” etc/passwd == cat etc/passwd |grep root
 6.grep只能抓文件内容，而管道 可以抓标准的输入stdin
 
 7.输出一个命令到屏幕:echo 内容
+
+8.管道抓取域，冒号旁边内容叫做域（抓取列）
+pulse:x:171:171:PulseAudio System Daemon:/var/run/pulse:/sbin/nologin
+cut 命令
+cut -d "分隔符" -f(域) 第几个域（第几列），第几列
+cat etc/passwd | cut -d ":" -f 1
+
+
+

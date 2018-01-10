@@ -1,1 +1,1 @@
-Welcome to the linux-1 wiki!
+RHCSA学习笔记
